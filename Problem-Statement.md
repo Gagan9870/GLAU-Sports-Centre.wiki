@@ -14,8 +14,11 @@ Students could also access any past held event details and check the winner and 
 This will help in attracting students towards sports activities as the student will get to know all the details easily and all the information will be at their fingertips.
 
 # OBJECTIVE
-*1.Boosting the Reach
-*2.Providing a Good User Experience
-*3.Manage the Participants Information
-*4.Easy Access to All Sports Club
-*5.Increase Visibility of the Tournament 
+* Boosting the Reach  
+* Providing a Good User Experience  
+* Manage the Participants Information  
+* Easy Access to All Sports Club    
+* Increase Visibility of the Tournament 
+
+
+  
